@@ -1,0 +1,28 @@
+Heuristica: nearest insertion
+
+Historico de insercoes:
+Passo 01: inserido (100.0000, 120.0000) | comprimento = 0.0000
+Passo 02: inserido (180.0000, 480.0000) | comprimento = 737.5636
+Passo 03: inserido (250.0000, 160.0000) | comprimento = 851.5903
+Passo 04: inserido (320.0000, 540.0000) | comprimento = 1109.2548
+Passo 05: inserido (420.0000, 260.0000) | comprimento = 1304.4952
+Passo 06: inserido (500.0000, 500.0000) | comprimento = 1566.4799
+Passo 07: inserido (610.0000, 130.0000) | comprimento = 2025.5574
+Passo 08: inserido (660.0000, 410.0000) | comprimento = 2288.0431
+Passo 09: inserido (740.0000, 220.0000) | comprimento = 2509.1343
+Passo 10: inserido (760.0000, 560.0000) | comprimento = 2851.9985
+
+Quantidade de pontos: 10
+Comprimento final: 2851.9985
+
+Circuito final:
+(100.0000, 120.0000)
+(250.0000, 160.0000)
+(420.0000, 260.0000)
+(610.0000, 130.0000)
+(740.0000, 220.0000)
+(180.0000, 480.0000)
+(320.0000, 540.0000)
+(500.0000, 500.0000)
+(660.0000, 410.0000)
+(760.0000, 560.0000)

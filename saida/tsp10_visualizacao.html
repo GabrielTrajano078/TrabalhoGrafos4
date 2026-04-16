@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Visualizacao TSP</title>
+  <style>
+    body {
+      background: #0f172a;
+      color: #e2e8f0;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 24px;
+    }
+    .card {
+      max-width: 1260px;
+      margin: 0 auto;
+      background: #111827;
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 12px 40px rgba(0, 0, 0, 0.25);
+    }
+    .legend {
+      display: flex;
+      gap: 18px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+    .legend span {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .swatch {
+      width: 18px;
+      height: 4px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+    svg {
+      width: 100%;
+      height: auto;
+      background: #f8fafc;
+      border-radius: 12px;
+    }
+    .caption {
+      margin-top: 12px;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Comparacao de heuristicas do TSP</h1>
+    <div class="legend">
+      <span><i class="swatch" style="background:#2563eb;"></i> nearest insertion: 2851.9985</span>
+      <span><i class="swatch" style="background:#dc2626;"></i> smallest insertion: 2099.5580</span>
+      <span><i class="swatch" style="background:#1f2937;"></i> cidades: 10</span>
+    </div>
+    <svg viewBox="0 0 1200 860" xmlns="http://www.w3.org/2000/svg">
+      <polyline points="40.00,820.00 294.55,752.12 583.03,582.42 905.45,803.03 1126.06,650.30 990.30,327.88 1160.00,73.33 718.79,175.15 413.33,107.27 175.76,209.09 40.00,820.00" fill="none" stroke="#dc2626" stroke-width="1.4" opacity="0.75" />
+      <polyline points="40.00,820.00 294.55,752.12 583.03,582.42 905.45,803.03 1126.06,650.30 175.76,209.09 413.33,107.27 718.79,175.15 990.30,327.88 1160.00,73.33 40.00,820.00" fill="none" stroke="#2563eb" stroke-width="1.4" opacity="0.75" />
+      <circle cx="40.00" cy="820.00" r="2.3" fill="#1f2937" />
+<circle cx="175.76" cy="209.09" r="2.3" fill="#1f2937" />
+<circle cx="294.55" cy="752.12" r="2.3" fill="#1f2937" />
+<circle cx="413.33" cy="107.27" r="2.3" fill="#1f2937" />
+<circle cx="583.03" cy="582.42" r="2.3" fill="#1f2937" />
+<circle cx="718.79" cy="175.15" r="2.3" fill="#1f2937" />
+<circle cx="905.45" cy="803.03" r="2.3" fill="#1f2937" />
+<circle cx="990.30" cy="327.88" r="2.3" fill="#1f2937" />
+<circle cx="1126.06" cy="650.30" r="2.3" fill="#1f2937" />
+<circle cx="1160.00" cy="73.33" r="2.3" fill="#1f2937" />
+    </svg>
+    <p class="caption">Azul: nearest insertion. Vermelho: smallest insertion.</p>
+  </div>
+</body>
+</html>
