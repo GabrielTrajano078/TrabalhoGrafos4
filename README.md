@@ -134,6 +134,5 @@ O repositorio ja contem:
 - instrucoes de execucao;
 - breve descricao das heuristicas.
 
-Falta apenas adicionar o link final do video antes da entrega:
 
-- Link do video: `PREENCHER_ANTES_DE_ENTREGAR`
+- Link do video: https://youtu.be/zwQj_RxcwYo
